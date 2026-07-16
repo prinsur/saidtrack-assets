@@ -1,0 +1,17 @@
+saidtrack-assets
+================
+
+This repository redistributes a pretrained speaker-embedding model as a
+build-time asset for the saidtrack realtime service.
+
+Model:     ERes2NetV2 (eres2netv2-cn-200k-v1)
+Source:    3D-Speaker, model iic/speech_eres2netv2_sv_zh-cn_16k-common
+           https://github.com/modelscope/3D-Speaker
+           https://www.modelscope.cn/models/iic/speech_eres2netv2_sv_zh-cn_16k-common
+Copyright: Alibaba DAMO Academy and the 3D-Speaker authors
+License:   Apache License 2.0 (see LICENSE)
+
+The distributed file eres2netv2.onnx is an ONNX export of the upstream
+PyTorch checkpoint, produced with the upstream export script
+(speakerlab/bin/export_speaker_embedding_onnx.py). Only the serialization
+format differs from the upstream weights.
